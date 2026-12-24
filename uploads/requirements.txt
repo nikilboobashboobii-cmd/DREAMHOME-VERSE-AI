@@ -1,0 +1,28 @@
+
+# Web Framework
+Flask
+
+# Database
+Flask-SQLAlchemy
+SQLAlchemy
+
+# User Authentication
+Flask-Login
+
+# Environment Variables
+python-dotenv
+
+# API Integration
+requests
+
+# Image Processing
+Pillow
+
+# Mathematical Processing
+numpy
+
+# Data Visualization
+matplotlib
+
+# Date and Time Utilities
+python-dateutil
